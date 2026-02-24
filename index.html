@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>i18n Audit</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-zinc-950 text-zinc-200 antialiased">
+
+  <!-- NAV -->
+  <header class="border-b border-zinc-800">
+    <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+      <h1 class="text-lg font-semibold tracking-tight">
+        i18n<span class="text-indigo-400">Audit</span>
+      </h1>
+      <div class="space-x-6 text-sm text-zinc-400">
+        <a href="https://github.com/i18n-audit" class="hover:text-white transition">GitHub</a>
+        <a href="#packages" class="hover:text-white transition">Packages</a>
+        <a href="#docs" class="hover:text-white transition">Docs</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="py-24 text-center">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-4xl md:text-5xl font-bold tracking-tight mb-6">
+        Audit your internationalization.<br />
+        <span class="text-indigo-400">Across languages.</span>
+      </h2>
+      <p class="text-zinc-400 text-lg max-w-2xl mx-auto mb-10">
+        i18n Audit scans your application code and detects real missing
+        translations — not just what exists in your language files.
+      </p>
+
+      <div class="flex justify-center gap-4">
+        <a href="https://github.com/i18n-audit"
+           class="bg-indigo-500 hover:bg-indigo-600 text-white px-6 py-3 rounded-lg text-sm font-medium transition">
+          View on GitHub
+        </a>
+        <a href="#packages"
+           class="border border-zinc-700 hover:border-zinc-500 px-6 py-3 rounded-lg text-sm font-medium transition">
+          Explore Packages
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="py-20 border-t border-zinc-800">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid md:grid-cols-3 gap-10 text-left">
+        
+        <div>
+          <h3 class="text-lg font-semibold mb-3">Real Usage Scanning</h3>
+          <p class="text-zinc-400 text-sm">
+            Scans actual function calls and template directives to detect
+            which translation keys are truly used in your codebase.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-semibold mb-3">Missing & Unused Detection</h3>
+          <p class="text-zinc-400 text-sm">
+            Identifies missing translations per locale and flags unused
+            keys that can be safely removed.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-semibold mb-3">Language-Agnostic Design</h3>
+          <p class="text-zinc-400 text-sm">
+            Built to support multiple ecosystems:
+            PHP, Laravel, Node, .NET and beyond.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PACKAGES -->
+  <section id="packages" class="py-20 border-t border-zinc-800">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h3 class="text-2xl font-semibold mb-10">Packages</h3>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <a href="https://github.com/i18n-audit/i18n-audit-laravel"
+           class="border border-zinc-800 hover:border-indigo-500 rounded-xl p-6 transition text-left">
+          <h4 class="font-semibold mb-2">Laravel</h4>
+          <p class="text-sm text-zinc-400">
+            Scans __(), trans(), Blade directives and compares with
+            PHP + JSON translations.
+          </p>
+        </a>
+
+        <div class="border border-zinc-800 rounded-xl p-6 text-left opacity-50">
+          <h4 class="font-semibold mb-2">Node.js</h4>
+          <p class="text-sm text-zinc-400">
+            Planned support for i18next and modern JS frameworks.
+          </p>
+        </div>
+
+        <div class="border border-zinc-800 rounded-xl p-6 text-left opacity-50">
+          <h4 class="font-semibold mb-2">.NET</h4>
+          <p class="text-sm text-zinc-400">
+            Planned support for resource files and ASP.NET localization.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- DOCS PREVIEW -->
+  <section id="docs" class="py-20 border-t border-zinc-800">
+    <div class="max-w-4xl mx-auto px-6 text-left">
+      <h3 class="text-2xl font-semibold mb-6">Quick Start</h3>
+
+      <div class="bg-zinc-900 border border-zinc-800 rounded-xl p-6 text-sm font-mono text-zinc-300">
+        <p class="mb-2 text-zinc-500"># Install via Composer</p>
+        <p>composer require i18n-audit/i18n-audit-laravel</p>
+
+        <p class="mt-6 mb-2 text-zinc-500"># Run audit</p>
+        <p>php artisan i18n:audit</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-zinc-800 py-10 text-center text-sm text-zinc-500">
+    <p>© 2026 i18n Audit — Open source under MIT license.</p>
+  </footer>
+
+</body>
+</html>
